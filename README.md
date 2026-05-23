@@ -3,8 +3,7 @@
 A full-stack flight booking application built with **Next.js 14**, **Supabase**, **Zustand**, and **Tailwind CSS**.
 
 ## 🚀 Live Demo
-
-> [Deploy to Vercel — see setup steps below]
+> https://flight-app-green.vercel.app/
 
 **Test credentials:**
 - Email: `testuser@flightapp.com`
