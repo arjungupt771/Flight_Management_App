@@ -265,4 +265,9 @@ Set environment variables in Vercel dashboard → Settings → Environment Varia
 
 ## 📸 Lighthouse PWA Screenshot
 
-> Run `npm run build && npm start`, then open Chrome DevTools → Lighthouse → PWA audit.
+> <img width="1876" height="982" alt="image" src="https://github.com/user-attachments/assets/fa9e5232-c462-4c48-81f8-62a84f271e8d" />
+> <img width="1890" height="1000" alt="image" src="https://github.com/user-attachments/assets/7204ade2-52c2-4a7d-8556-9141177f0933" />
+> <img width="1919" height="987" alt="image" src="https://github.com/user-attachments/assets/98077b71-eae8-4db5-9e51-98753bceac35" />
+
+
+
